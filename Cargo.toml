@@ -1,0 +1,11 @@
+[package]
+name = "lingenic-compose-engraving"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "｢‍｣ Lingenic Compose Engraving: Parser for .engraving copperplate font files"
+repository = "https://github.com/lingenicllc/lingenic-compose-engraving"
+
+[dependencies]
+chisel-path = { package = "lingenic-compose-chisel-path", path = "../lingenic-compose-chisel-path" }
+pen-path = { package = "lingenic-compose-pen-path", path = "../lingenic-compose-pen-path" }
